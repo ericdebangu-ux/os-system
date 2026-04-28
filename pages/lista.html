@@ -1,0 +1,16 @@
+<div class="card">
+<h2>Ordens</h2>
+
+<div id="listaOS"></div>
+</div>
+
+<script>
+getOS().then(data=>{
+    listaOS.innerHTML=data.map(o=>`
+        <div style="padding:10px;border-bottom:1px solid #eee">
+            <b>${o.numeroOS}</b><br>
+            ${o.cliente} - ${o.status}
+        </div>
+    `).join("");
+});
+</script>

@@ -1,0 +1,11 @@
+<div class="card">
+<h2>Dashboard</h2>
+
+<h3 id="total"></h3>
+</div>
+
+<script>
+getOS().then(data=>{
+    total.innerText="Total OS: "+data.length;
+});
+</script>

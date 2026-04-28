@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sistema OS</title>
+
+<style>
+body{margin:0;font-family:Arial;display:flex;background:#f1f5f9}
+.sidebar{width:220px;background:#0f172a;color:white;height:100vh;padding:20px}
+.sidebar button{width:100%;margin:10px 0;padding:10px;background:#1e293b;color:white;border:none;cursor:pointer}
+.main{flex:1;padding:20px}
+.card{background:white;padding:20px;border-radius:10px}
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+<button onclick="load('dashboard')">Dashboard</button>
+<button onclick="load('nova')">Nova OS</button>
+<button onclick="load('lista')">Ordens</button>
+</div>
+
+<div class="main">
+<div id="content"></div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

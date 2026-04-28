@@ -1,0 +1,41 @@
+<div class="card">
+<h2>Nova OS</h2>
+
+<input id="cliente" placeholder="Cliente">
+<input id="telefone" placeholder="Telefone">
+
+<select id="status">
+<option>Aberto</option>
+<option>Em andamento</option>
+<option>Finalizado</option>
+</select>
+
+<button onclick="salvar()">Salvar</button>
+</div>
+
+<script>
+function salvar(){
+
+    const os={
+        numeroOS:"OS-"+Date.now(),
+        cliente:cliente.value,
+        telefone:telefone.value,
+        status:status.value,
+        tipo:"Instalação"
+    };
+
+    saveOS(os);
+
+    // WhatsApp Web
+    const msg=encodeURIComponent(
+`🧾 Nova OS
+${os.numeroOS}
+Cliente: ${os.cliente}
+Status: ${os.status}`
+    );
+
+    window.open(`https://wa.me/55${os.telefone}?text=${msg}`);
+
+    alert("Salvo!");
+}
+</script>
